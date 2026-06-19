@@ -1,1 +1,103 @@
-git init
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Adventure Game</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🎮 Ultimate Adventure Game</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Enter the World of Adventure</h2>
+            <p>Fight enemies, unlock treasures, and become a legend.</p>
+
+            <div class="buttons">
+                <button onclick="playGame()">▶ Play</button>
+                <button onclick="startGame()">🚀 Start Game</button>
+                <button onclick="downloadGame()">⬇ Download</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>Game Details</h2>
+        <p>
+            Ultimate Adventure is an action-packed game where players
+            explore magical lands, defeat powerful bosses, and complete
+            exciting missions.
+        </p>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+        <h2>Game Features</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>⚔ Epic Battles</h3>
+                <p>Fight against powerful enemies.</p>
+            </div>
+
+            <div class="card">
+                <h3>🗺 Open World</h3>
+                <p>Explore beautiful locations.</p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 Achievements</h3>
+                <p>Unlock rewards and trophies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+        <h2>Game Gallery</h2>
+
+        <div class="gallery">
+            <img src= "OIP.webp" alt="Game Image">
+            <img src= "download.webp" alt="Game Image">
+            <img src= "OIP (1).webp" alt="Game Image">
+        </div>
+    </section>
+
+    <!-- Extra Controls -->
+    <section class="section">
+        <h2>More Options</h2>
+
+        <div class="buttons">
+            <button onclick="showLeaderboard()">🏅 Leaderboard</button>
+            <button onclick="openSettings()">⚙ Settings</button>
+            <button onclick="viewProfile()">👤 Profile</button>
+        </div>
+
+        <div id="messageBox"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: support@ultimategame.com</p>
+        <p>© 2026 Ultimate Adventure Game</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
